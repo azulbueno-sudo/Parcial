@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Portfolio - Azul Bueno</title>
+    <title>Mi Portfolio y Preferencias - Azul Bueno</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Inter:wght@100..900&display=swap" rel="stylesheet">
     
     <style>
-        /* Estilos solicitados */
+        /* Reglas tipográficas solicitadas */
         h1 {
             font-family: 'Bitter', serif;
             color: #0000FF; /* Azul */
@@ -25,7 +25,8 @@
             color: #000000; /* Negro */
             font-size: 9pt;
         }
-        /* Estilos adicionales de maquetación limpia */
+
+        /* Maquetación básica y vistas de sección */
         body {
             max-width: 800px;
             margin: 40px auto;
@@ -33,6 +34,22 @@
             background-color: #ffffff;
             line-height: 1.5;
         }
+        section {
+            padding: 20px 0;
+            margin-bottom: 40px;
+        }
+        .divisor {
+            border: 0;
+            height: 1px;
+            background: #dddddd;
+            margin: 40px 0;
+        }
+        a {
+            color: #0000FF;
+            text-decoration: underline;
+        }
+        
+        /* Contenedores de Imágenes */
         .galeria-imagenes {
             margin: 20px 0;
         }
@@ -52,6 +69,31 @@
             font-size: 8.5pt;
             color: #555555;
         }
+
+        /* Contenedores de Video */
+        .video-contenedor {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #fafafa;
+            border: 1px solid #e0e0e0;
+        }
+        .reproductor {
+            position: relative;
+            padding-bottom: 56.25%; /* Relación 16:9 */
+            height: 0;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .reproductor iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Bloque de Licencia del sitio */
         .licencia-sitio {
             margin-top: 30px;
             padding: 15px;
@@ -59,54 +101,28 @@
             border-left: 3px solid #0000FF;
         }
         nav {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #dddddd;
-        }
-        a {
-            color: #0000FF;
-            text-decoration: underline;
+            margin: 20px 0;
+            padding: 10px;
+            background-color: #f0f4ff;
         }
     </style>
 </head>
 <body>
 
-    <h1>Mi Portfolio</h1>
-    <h2>Azul Bueno - Diseñadora gráfica</h2>
-    
-    <p>Egresada de la Universidad Provincial de Córdoba en 2024, actualmente me encuentro cursando la Licenciatura en Diseño y paralelamente trabajo como freelancer. Les comparto un referente del diseño que me gusta mucho: <a href="https://www.ninioeditor.com/munari" target="_blank" rel="noopener noreferrer">Bruno Munari</a>.</p>
-    
-    <p>Sitio Web creado para la materia Laboratorio Digital en 2026, <a href="https://buendisenoazul.wordpress.com/?_gl=1*107uru1*_gcl_au*ODc4Njk2OTQ0LjE3NzYxODY5ODQuMTcyNTI5MDk1NC4xNzgxMzg0MTkyLjE3ODEzODQyMDE." target="_blank" rel="noopener noreferrer">Buen Diseño Azul - WordPress</a>.</p>
-
-    <div class="galeria-imagenes">
-        <h3>Galería de Proyectos / Referencias</h3>
+    <section id="portfolio">
+        <h1>Mi Portfolio</h1>
+        <h2>Azul Bueno - Diseñadora gráfica</h2>
         
-        <div class="imagen-contenedor">
-            <a href="https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch_Hall_-_Altstadt_-_Salinenstra%C3%9Fe_-_Ansicht_von_NNW_(1).jpg#/media/File:Schw%C3%A4bisch_Hall_-_Altstadt_-_Salinenstra%C3%9Fe_-_Ansicht_von_NNW_(1).jpg" target="_blank">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Schw%C3%A4bisch_Hall_-_Altstadt_-_Salinenstra%C3%9Fe_-_Ansicht_von_NNW_%281%29.jpg/1280px-Schw%C3%A4bisch_Hall_-_Altstadt_-_Salinenstra%C3%9Fe_-_Ansicht_von_NNW_%281%29.jpg" alt="Schwäbisch Hall - Altstadt - Salinenstraße - Ansicht von NNW (1).jpg">
-            </a>
-            <div class="derechos-autor">
-                <strong>Descripción de Derechos de Autor:</strong> Esta obra fue fotografiada por Roman Eisele (User:Aristeas) como un trabajo propio ("Own work"). Se encuentra protegida pero disponible bajo la licencia libre <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank">Creative Commons Attribution-Share Alike 4.0 International (CC BY-SA 4.0)</a>. Esto permite su copia, distribución y modificación siempre que se otorgue el crédito correspondiente al autor original y se comparta bajo la misma licencia. <a href="https://commons.wikimedia.org/w/index.php?curid=153313154" target="_blank">Enlace de procedencia</a>.
-            </div>
-        </div>
+        <p>Egresada de la Universidad Provincial de Córdoba en 2024, actualmente me encuentro cursando la Licenciatura en Diseño y paralelamente trabajo como freelancer. Les comparto un referente del diseño que me gusta mucho: <a href="https://www.ninioeditor.com/munari" target="_blank" rel="noopener noreferrer">Bruno Munari</a>.</p>
+        
+        <p>Sitio Web creado para la materia Laboratorio Digital en 2026, <a href="https://buendisenoazul.wordpress.com/?_gl=1*107uru1*_gcl_au*ODc4Njk2OTQ0LjE3NzYxODY5ODQuMTcyNTI5MDk1NC4xNzgxMzg0MTkyLjE3ODEzODQyMDE." target="_blank" rel="noopener noreferrer">Buen Diseño Azul - WordPress</a>.</p>
 
-        <div class="imagen-contenedor">
-            <a href="https://commons.wikimedia.org/wiki/File:The_Beach_at_Sainte-Adresse_by_Fr%C3%A9d%C3%A9ric_Bazille,_High_Museum_of_Art.jpg#/media/File:The_Beach_at_Sainte-Adresse_by_Fr%C3%A9d%C3%A9ric_Bazille,_High_Museum_of_Art.jpg" target="_blank">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/The_Beach_at_Sainte-Adresse_by_Fr%C3%A9d%C3%A9ric_Bazille%2C_High_Museum_of_Art.jpg/1280px-The_Beach_at_Sainte-Adresse_by_Fr%C3%A9d%C3%A9ric_Bazille%2C_High_Museum_of_Art.jpg" alt="The Beach at Sainte-Adresse by Frédéric Bazille, High Museum of Art.jpg">
-            </a>
-            <div class="derechos-autor">
-                <strong>Descripción de Derechos de Autor:</strong> "La playa de Sainte-Adresse" es una pintura del artista francés Frédéric Bazille (1841–1870). Esta obra pertenece al <strong>Dominio Público (Public Domain)</strong> debido a que los derechos patrimoniales del autor han expirado (han transcurrido más de 100 años desde su fallecimiento). Es de uso enteramente libre para cualquier fin. <a href="https://commons.wikimedia.org/w/index.php?curid=28867070" target="_blank">Enlace de procedencia</a>.
-            </div>
-        </div>
-    </div>
+        <nav>
+            <p><a href="#musica">Ir a Preferencias Audiovisuales (Sección Música) &rarr;</a></p>
+        </nav>
 
-    <div class="licencia-sitio">
-        <p><strong>Licencia de esta Obra:</strong> Este sitio web y el portfolio aquí expuesto se distribuyen bajo una Licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" target="_blank" rel="noopener noreferrer">Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>. Eres libre de compartir y adaptar el contenido reconociendo la autoría de Azul Bueno, sin fines comerciales.</p>
-    </div>
-
-    <nav>
-        <p><a href="musica.html">Ir a Preferencias Audiovisuales (Sección Música) &rarr;</a></p>
-    </nav>
-
-</body>
-</html>
+        <div class="galeria-imagenes">
+            <h3>Galería de Proyectos / Referencias</h3>
+            
+            <div class="imagen-contenedor">
+                <a href="https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch_Hall_-_Altstadt_-_Salinenstra%C3%9Fe_-_Ansicht_von_NNW_(1).jpg#/media/File:Schw%C3%A4bisch_Hall_-_Altstadt_-_Salinenstra%C3%
